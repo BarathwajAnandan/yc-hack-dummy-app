@@ -107,7 +107,7 @@ export default function PricingPage()
                 </div>
               </CardContent>
               <CardFooter>
-                <Button className="w-full" variant="outline">
+                <Button className="w-full border-2 border-gray-300 hover:border-emerald-600 hover:text-emerald-600 font-medium rounded-lg transition-all duration-200" variant="outline">
                   Start Free Trial
                 </Button>
               </CardFooter>
@@ -145,7 +145,7 @@ export default function PricingPage()
                 </div>
               </CardContent>
               <CardFooter>
-                <Button className="w-full" variant="outline">
+                <Button className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-lg shadow-lg shadow-emerald-600/30 hover:shadow-emerald-600/40 transform hover:scale-105 transition-all duration-200 focus:ring-4 focus:ring-emerald-600/20">
                   Start Free Trial
                 </Button>
               </CardFooter>
@@ -182,7 +182,7 @@ export default function PricingPage()
                 </div>
               </CardContent>
               <CardFooter>
-                <Button className="w-full" variant="outline">
+                <Button className="w-full border-2 border-gray-300 hover:border-emerald-600 hover:text-emerald-600 font-medium rounded-lg transition-all duration-200" variant="outline">
                   Contact Sales
                 </Button>
               </CardFooter>
