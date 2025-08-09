@@ -107,45 +107,51 @@ export default function PricingPage()
                 </div>
               </CardContent>
               <CardFooter>
-                <Button className="w-full" variant="outline">
+                <Button className="w-full border-2 border-emerald-200 text-emerald-700 hover:bg-emerald-50 hover:border-emerald-300 font-medium py-3 px-6 rounded-lg shadow-md hover:shadow-lg transform hover:scale-104 transition-all duration-200" size="lg" variant="outline">
                   Start Free Trial
                 </Button>
               </CardFooter>
             </Card>
 
             {/* Professional Plan */}
-            <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow w-full max-w-sm">
-              <CardHeader className="text-center">
-                <CardTitle className="text-2xl">Professional</CardTitle>
+            <Card className="border-2 border-emerald-500 bg-gradient-to-br from-emerald-50/50 to-white shadow-xl hover:shadow-2xl transition-all duration-300 w-full max-w-sm relative">
+              <div className="absolute -top-3 left-1/2 transform -translate-x-1/2">
+                <span className="bg-emerald-600 text-white px-4 py-1 rounded-full text-sm font-semibold shadow-lg">
+                  Most Popular
+                </span>
+              </div>
+              <CardHeader className="text-center pt-8">
+                <CardTitle className="text-2xl font-bold">Professional</CardTitle>
+                {/* <CardDescription>Perfect for small teams getting started</CardDescription> */}
                 <div className="mt-4">
-                  <span className="text-base">$79</span>
-                  <span className="text-gray-600">/month</span>
+                  <span className="text-4xl font-bold text-emerald-700">$79</span>
+                  <span className="text-gray-600 font-bold">/month</span>
                 </div>
               </CardHeader>
               <CardContent className="space-y-4">
                 <div className="flex items-center space-x-2">
                   <Check className="h-4 w-4 text-emerald-600" />
-                  <span>Up to 25 team members</span>
+                  <span className="font-semibold">Up to 25 team members</span>
                 </div>
                 <div className="flex items-center space-x-2">
                   <Check className="h-4 w-4 text-emerald-600" />
-                  <span>10,000 automation runs/month</span>
+                  <span className="font-semibold">10,000 automation runs/month</span>
                 </div>
                 <div className="flex items-center space-x-2">
                   <Check className="h-4 w-4 text-emerald-600" />
-                  <span>All integrations included</span>
+                  <span className="font-semibold">All integrations included</span>
                 </div>
                 <div className="flex items-center space-x-2">
                   <Check className="h-4 w-4 text-emerald-600" />
-                  <span>Priority support</span>
+                  <span className="font-semibold">Priority support</span>
                 </div>
                 <div className="flex items-center space-x-2">
                   <Check className="h-4 w-4 text-emerald-600" />
-                  <span>Advanced analytics</span>
+                  <span className="font-semibold">Advanced analytics</span>
                 </div>
               </CardContent>
               <CardFooter>
-                <Button className="w-full" variant="outline">
+                <Button className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-3 px-6 rounded-lg shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200 border-0" size="lg">
                   Start Free Trial
                 </Button>
               </CardFooter>
@@ -182,7 +188,7 @@ export default function PricingPage()
                 </div>
               </CardContent>
               <CardFooter>
-                <Button className="w-full" variant="outline">
+                <Button className="w-full border-2 border-gray-300 text-gray-700 hover:bg-gray-50 hover:border-gray-400 font-medium py-3 px-6 rounded-lg shadow-md hover:shadow-lg transform hover:scale-104 transition-all duration-200" size="lg" variant="outline">
                   Contact Sales
                 </Button>
               </CardFooter>
@@ -277,11 +283,11 @@ export default function PricingPage()
               Start your free trial today and streamline your workflow.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" className="bg-emerald-600 hover:bg-emerald-700">
+              <Button size="lg" className="bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-4 px-8 rounded-lg shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200">
                 Start Free Trial
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Button>
-              <Button size="lg" variant="outline">
+              <Button size="lg" className="border-2 border-emerald-200 text-emerald-700 hover:bg-emerald-50 hover:border-emerald-300 font-medium py-4 px-8 rounded-lg shadow-md hover:shadow-lg transform hover:scale-104 transition-all duration-200" variant="outline">
                 Schedule Demo
               </Button>
             </div>
