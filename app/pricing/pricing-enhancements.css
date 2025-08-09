@@ -1,0 +1,74 @@
+/* Enhanced CTA Button Styles for Hypothesis 123fg - Von Restorff Effect Implementation */
+
+.plan-cta-btn {
+  /* Enhanced visual hierarchy using brand emerald color */
+  background: linear-gradient(135deg, #059669 0%, #047857 100%);
+  border-radius: 8px;
+  box-shadow: 
+    0 4px 14px 0 rgba(5, 150, 105, 0.3),
+    0 2px 4px 0 rgba(0, 0, 0, 0.1);
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  font-weight: 600;
+  letter-spacing: 0.025em;
+}
+
+.plan-cta-btn:hover {
+  background: linear-gradient(135deg, #047857 0%, #065f46 100%);
+  box-shadow: 
+    0 8px 25px 0 rgba(5, 150, 105, 0.4),
+    0 4px 8px 0 rgba(0, 0, 0, 0.15);
+  transform: scale(1.04) translateY(-2px);
+}
+
+.plan-cta-btn:active {
+  transform: scale(1.02) translateY(-1px);
+  box-shadow: 
+    0 4px 12px 0 rgba(5, 150, 105, 0.35),
+    0 2px 4px 0 rgba(0, 0, 0, 0.12);
+}
+
+.plan-cta-btn:focus-visible {
+  outline: 2px solid #10b981;
+  outline-offset: 2px;
+  box-shadow: 
+    0 4px 14px 0 rgba(5, 150, 105, 0.3),
+    0 0 0 3px rgba(16, 185, 129, 0.2);
+}
+
+/* Ensure high contrast ratio for accessibility */
+.plan-cta-btn {
+  color: #ffffff;
+}
+
+/* Additional enhancement for enterprise button */
+.plan-cta-btn.enterprise {
+  background: linear-gradient(135deg, #047857 0%, #065f46 100%);
+  border: 2px solid #10b981;
+}
+
+.plan-cta-btn.enterprise:hover {
+  background: linear-gradient(135deg, #065f46 0%, #064e3b 100%);
+  border-color: #059669;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .plan-cta-btn {
+    padding: 12px 24px;
+    font-size: 16px;
+  }
+}
+
+/* Animation for enhanced attention */
+@keyframes subtle-pulse {
+  0%, 100% {
+    box-shadow: 0 4px 14px 0 rgba(5, 150, 105, 0.3), 0 2px 4px 0 rgba(0, 0, 0, 0.1);
+  }
+  50% {
+    box-shadow: 0 6px 20px 0 rgba(5, 150, 105, 0.4), 0 3px 6px 0 rgba(0, 0, 0, 0.12);
+  }
+}
+
+.plan-cta-btn.animate-pulse {
+  animation: subtle-pulse 2s ease-in-out infinite;
+}

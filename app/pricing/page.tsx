@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/components/ui/card"
+import './pricing-enhancements.css'
 
 import { Check, Zap, Shield, Users, BarChart3, ArrowRight, Menu, X } from 'lucide-react'
 import Image from "next/image"
@@ -107,7 +108,7 @@ export default function PricingPage()
                 </div>
               </CardContent>
               <CardFooter>
-                <Button className="w-full" variant="outline">
+                <Button className="w-full plan-cta-btn bg-emerald-600 hover:bg-emerald-700 shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200 rounded-lg font-semibold">
                   Start Free Trial
                 </Button>
               </CardFooter>
@@ -145,7 +146,7 @@ export default function PricingPage()
                 </div>
               </CardContent>
               <CardFooter>
-                <Button className="w-full" variant="outline">
+                <Button className="w-full plan-cta-btn bg-emerald-600 hover:bg-emerald-700 shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200 rounded-lg font-semibold">
                   Start Free Trial
                 </Button>
               </CardFooter>
@@ -182,7 +183,7 @@ export default function PricingPage()
                 </div>
               </CardContent>
               <CardFooter>
-                <Button className="w-full" variant="outline">
+                <Button className="w-full plan-cta-btn bg-emerald-700 hover:bg-emerald-800 shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200 rounded-lg font-semibold border-2 border-emerald-500">
                   Contact Sales
                 </Button>
               </CardFooter>
@@ -277,7 +278,7 @@ export default function PricingPage()
               Start your free trial today and streamline your workflow.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" className="bg-emerald-600 hover:bg-emerald-700">
+              <Button size="lg" className="plan-cta-btn bg-emerald-600 hover:bg-emerald-700 shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200 rounded-lg font-semibold">
                 Start Free Trial
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Button>
