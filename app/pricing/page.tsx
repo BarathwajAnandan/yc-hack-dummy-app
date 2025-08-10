@@ -35,7 +35,7 @@ export default function PricingPage()
             <Button variant="ghost" className="hidden md:inline-flex">
               Sign In
             </Button>
-            <Button className="bg-emerald-600 hover:bg-emerald-700">
+            <Button className="bg-emerald-600 hover:bg-emerald-700 border-radius: 8px shadow-lg shadow-emerald-600/30 transition-all hover:scale-[1.04] focus:ring-2 focus:ring-emerald-500">
               Start Free Trial
             </Button>
             <Button variant="ghost" size="icon" className="md:hidden">
@@ -107,19 +107,22 @@ export default function PricingPage()
                 </div>
               </CardContent>
               <CardFooter>
-                <Button className="w-full" variant="outline">
+                <Button className="w-full rounded-lg shadow-md shadow-emerald-600/20 bg-emerald-600 hover:bg-emerald-700 transition-all hover:scale-[1.04] focus:ring-2 focus:ring-emerald-500 text-white font-semibold" variant="outline">
                   Start Free Trial
                 </Button>
               </CardFooter>
             </Card>
 
-            {/* Professional Plan */}
-            <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow w-full max-w-sm">
-              <CardHeader className="text-center">
-                <CardTitle className="text-2xl">Professional</CardTitle>
+            {/* Professional Plan - HIGHLIGHTED */}
+            <Card className="border-3 border-emerald-500 shadow-xl hover:shadow-2xl transition-all w-full max-w-sm bg-gradient-to-br from-emerald-50/50 to-white relative">
+              <div className="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-emerald-600 text-white px-4 py-1 rounded-full text-sm font-bold shadow-lg">
+                🔥 Most Popular
+              </div>
+              <CardHeader className="text-center pt-6">
+                <CardTitle className="text-2xl font-bold text-emerald-800">Professional</CardTitle>
                 <div className="mt-4">
-                  <span className="text-base">$79</span>
-                  <span className="text-gray-600">/month</span>
+                  <span className="text-base font-bold text-emerald-900">$79</span>
+                  <span className="text-gray-700 font-bold">/month</span>
                 </div>
               </CardHeader>
               <CardContent className="space-y-4">
@@ -145,7 +148,7 @@ export default function PricingPage()
                 </div>
               </CardContent>
               <CardFooter>
-                <Button className="w-full" variant="outline">
+                <Button className="w-full rounded-lg shadow-lg shadow-emerald-600/30 bg-emerald-600 hover:bg-emerald-700 transition-all hover:scale-[1.04] focus:ring-2 focus:ring-emerald-500 text-white font-bold border-0" variant="outline">
                   Start Free Trial
                 </Button>
               </CardFooter>
@@ -182,7 +185,7 @@ export default function PricingPage()
                 </div>
               </CardContent>
               <CardFooter>
-                <Button className="w-full" variant="outline">
+                <Button className="w-full rounded-lg shadow-md shadow-gray-400/20 hover:shadow-lg hover:shadow-gray-400/30 transition-all hover:scale-[1.02] focus:ring-2 focus:ring-gray-400 font-semibold" variant="outline">
                   Contact Sales
                 </Button>
               </CardFooter>
@@ -277,11 +280,11 @@ export default function PricingPage()
               Start your free trial today and streamline your workflow.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" className="bg-emerald-600 hover:bg-emerald-700">
+              <Button size="lg" className="bg-emerald-600 hover:bg-emerald-700 rounded-lg shadow-lg shadow-emerald-600/30 transition-all hover:scale-[1.04] focus:ring-2 focus:ring-emerald-500 font-bold">
                 Start Free Trial
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Button>
-              <Button size="lg" variant="outline">
+              <Button size="lg" variant="outline" className="rounded-lg shadow-md shadow-gray-400/20 hover:shadow-lg hover:shadow-gray-400/30 transition-all hover:scale-[1.02] focus:ring-2 focus:ring-gray-400 font-semibold">
                 Schedule Demo
               </Button>
             </div>
