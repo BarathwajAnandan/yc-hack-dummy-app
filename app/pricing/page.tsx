@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/components/ui/card"
 
-import { Check, Zap, Shield, Users, BarChart3, ArrowRight, Menu, X } from 'lucide-react'
+import { Check, Zap, Shield, Users, BarChart3, ArrowRight, Menu, X, Star } from 'lucide-react'
 import Image from "next/image"
 import Link from "next/link"
 
@@ -107,45 +107,53 @@ export default function PricingPage()
                 </div>
               </CardContent>
               <CardFooter>
-                <Button className="w-full" variant="outline">
+                <Button className="w-full border-2 border-emerald-600 text-emerald-600 hover:bg-emerald-600 hover:text-white font-semibold py-2.5 px-6 rounded-lg shadow-md hover:shadow-lg transform hover:scale-102 transition-all duration-200" variant="outline">
                   Start Free Trial
                 </Button>
               </CardFooter>
             </Card>
 
             {/* Professional Plan */}
-            <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow w-full max-w-sm">
-              <CardHeader className="text-center">
-                <CardTitle className="text-2xl">Professional</CardTitle>
+            <Card className="border-2 border-emerald-600 shadow-xl hover:shadow-2xl transition-all duration-300 w-full max-w-sm relative bg-gradient-to-br from-emerald-50/50 to-white transform hover:scale-105">
+              {/* Popular Badge */}
+              <div className="absolute -top-3 left-1/2 transform -translate-x-1/2">
+                <div className="bg-emerald-600 text-white px-4 py-1 rounded-full text-sm font-semibold flex items-center space-x-1 shadow-lg">
+                  <Star className="h-3 w-3" />
+                  <span>Most Popular</span>
+                </div>
+              </div>
+              <CardHeader className="text-center pt-8">
+                <CardTitle className="text-2xl font-bold text-emerald-700">Professional</CardTitle>
+                {/* <CardDescription>Perfect for small teams getting started</CardDescription> */}
                 <div className="mt-4">
-                  <span className="text-base">$79</span>
-                  <span className="text-gray-600">/month</span>
+                  <span className="text-4xl font-bold text-emerald-600">$79</span>
+                  <span className="text-gray-600 font-bold">/month</span>
                 </div>
               </CardHeader>
               <CardContent className="space-y-4">
                 <div className="flex items-center space-x-2">
                   <Check className="h-4 w-4 text-emerald-600" />
-                  <span>Up to 25 team members</span>
+                  <span className="font-medium">Up to 25 team members</span>
                 </div>
                 <div className="flex items-center space-x-2">
                   <Check className="h-4 w-4 text-emerald-600" />
-                  <span>10,000 automation runs/month</span>
+                  <span className="font-medium">10,000 automation runs/month</span>
                 </div>
                 <div className="flex items-center space-x-2">
                   <Check className="h-4 w-4 text-emerald-600" />
-                  <span>All integrations included</span>
+                  <span className="font-medium">All integrations included</span>
                 </div>
                 <div className="flex items-center space-x-2">
                   <Check className="h-4 w-4 text-emerald-600" />
-                  <span>Priority support</span>
+                  <span className="font-medium">Priority support</span>
                 </div>
                 <div className="flex items-center space-x-2">
                   <Check className="h-4 w-4 text-emerald-600" />
-                  <span>Advanced analytics</span>
+                  <span className="font-medium">Advanced analytics</span>
                 </div>
               </CardContent>
               <CardFooter>
-                <Button className="w-full" variant="outline">
+                <Button className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-3 px-6 rounded-lg shadow-lg hover:shadow-xl transform hover:scale-104 transition-all duration-200 border-0" size="lg">
                   Start Free Trial
                 </Button>
               </CardFooter>
@@ -182,7 +190,7 @@ export default function PricingPage()
                 </div>
               </CardContent>
               <CardFooter>
-                <Button className="w-full" variant="outline">
+                <Button className="w-full border-2 border-gray-300 text-gray-700 hover:bg-gray-100 hover:border-gray-400 font-semibold py-2.5 px-6 rounded-lg shadow-md hover:shadow-lg transform hover:scale-102 transition-all duration-200" variant="outline">
                   Contact Sales
                 </Button>
               </CardFooter>
