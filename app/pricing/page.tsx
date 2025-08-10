@@ -114,38 +114,42 @@ export default function PricingPage()
             </Card>
 
             {/* Professional Plan */}
-            <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow w-full max-w-sm">
-              <CardHeader className="text-center">
-                <CardTitle className="text-2xl">Professional</CardTitle>
+            <Card className="border-2 border-emerald-500 shadow-xl hover:shadow-2xl transition-all duration-300 w-full max-w-sm relative bg-gradient-to-b from-emerald-50 to-white">
+              {/* Popular Badge */}
+              <div className="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-emerald-600 text-white px-4 py-1 rounded-full text-sm font-semibold shadow-lg">
+                Popular
+              </div>
+              <CardHeader className="text-center pt-8">
+                <CardTitle className="text-2xl font-bold text-emerald-700">Professional</CardTitle>
                 <div className="mt-4">
-                  <span className="text-base">$79</span>
-                  <span className="text-gray-600">/month</span>
+                  <span className="text-3xl font-bold text-emerald-700">$79</span>
+                  <span className="text-gray-600 font-bold">/month</span>
                 </div>
               </CardHeader>
               <CardContent className="space-y-4">
                 <div className="flex items-center space-x-2">
                   <Check className="h-4 w-4 text-emerald-600" />
-                  <span>Up to 25 team members</span>
+                  <span className="font-semibold">Up to 25 team members</span>
                 </div>
                 <div className="flex items-center space-x-2">
                   <Check className="h-4 w-4 text-emerald-600" />
-                  <span>10,000 automation runs/month</span>
+                  <span className="font-semibold">10,000 automation runs/month</span>
                 </div>
                 <div className="flex items-center space-x-2">
                   <Check className="h-4 w-4 text-emerald-600" />
-                  <span>All integrations included</span>
+                  <span className="font-semibold">All integrations included</span>
                 </div>
                 <div className="flex items-center space-x-2">
                   <Check className="h-4 w-4 text-emerald-600" />
-                  <span>Priority support</span>
+                  <span className="font-semibold">Priority support</span>
                 </div>
                 <div className="flex items-center space-x-2">
                   <Check className="h-4 w-4 text-emerald-600" />
-                  <span>Advanced analytics</span>
+                  <span className="font-semibold">Advanced analytics</span>
                 </div>
               </CardContent>
               <CardFooter>
-                <Button className="w-full" variant="outline">
+                <Button className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200 border-0 rounded-lg h-12 text-base" size="lg">
                   Start Free Trial
                 </Button>
               </CardFooter>
