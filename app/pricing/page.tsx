@@ -84,8 +84,8 @@ export default function PricingPage()
                 <CardTitle className="text-2xl">Starter</CardTitle>
                 {/* <CardDescription>Perfect for small teams getting started</CardDescription> */}
                 <div className="mt-4">
-                  <span className="text-base">$29</span>
-                  <span className="text-gray-600">/month</span>
+                  <span className="text-4xl font-bold">$29</span>
+                  <span className="text-gray-600 font-bold">/month</span>
                 </div>
               </CardHeader>
               <CardContent className="space-y-4">
@@ -107,45 +107,50 @@ export default function PricingPage()
                 </div>
               </CardContent>
               <CardFooter>
-                <Button className="w-full" variant="outline">
+                <Button className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-lg shadow-lg shadow-emerald-600/30 hover:shadow-xl hover:shadow-emerald-600/40 hover:scale-105 transition-all duration-200">
                   Start Free Trial
                 </Button>
               </CardFooter>
             </Card>
 
             {/* Professional Plan */}
-            <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow w-full max-w-sm">
+            <Card className="border-2 border-emerald-600 shadow-xl hover:shadow-2xl transition-shadow w-full max-w-sm bg-emerald-50/50 relative">
+              <div className="absolute -top-3 left-1/2 transform -translate-x-1/2">
+                <div className="bg-emerald-600 text-white px-4 py-1 rounded-full text-sm font-semibold">
+                  Most Popular
+                </div>
+              </div>
               <CardHeader className="text-center">
-                <CardTitle className="text-2xl">Professional</CardTitle>
+                <CardTitle className="text-2xl font-bold text-emerald-700">Professional</CardTitle>
                 <div className="mt-4">
-                  <span className="text-base">$79</span>
-                  <span className="text-gray-600">/month</span>
+                  <span className="text-4xl font-bold text-emerald-900">$79</span>
+                  <span className="text-gray-600 font-bold">/month</span>
                 </div>
               </CardHeader>
               <CardContent className="space-y-4">
                 <div className="flex items-center space-x-2">
                   <Check className="h-4 w-4 text-emerald-600" />
-                  <span>Up to 25 team members</span>
+                  <span className="font-semibold">Up to 25 team members</span>
                 </div>
                 <div className="flex items-center space-x-2">
                   <Check className="h-4 w-4 text-emerald-600" />
-                  <span>10,000 automation runs/month</span>
+                  <span className="font-semibold">10,000 automation runs/month</span>
                 </div>
                 <div className="flex items-center space-x-2">
                   <Check className="h-4 w-4 text-emerald-600" />
-                  <span>All integrations included</span>
+                  <span className="font-semibold">All integrations included</span>
                 </div>
                 <div className="flex items-center space-x-2">
                   <Check className="h-4 w-4 text-emerald-600" />
-                  <span>Priority support</span>
+                  <span className="font-semibold">Priority support</span>
                 </div>
                 <div className="flex items-center space-x-2">
                   <Check className="h-4 w-4 text-emerald-600" />
-                  <span>Advanced analytics</span>
+                  <span className="font-semibold">Advanced analytics</span>
                 </div>
               </CardContent>
               <CardFooter>
-                <Button className="w-full" variant="outline">
+                <Button className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-lg shadow-lg shadow-emerald-600/30 hover:shadow-xl hover:shadow-emerald-600/40 hover:scale-105 transition-all duration-200">
                   Start Free Trial
                 </Button>
               </CardFooter>
@@ -156,7 +161,7 @@ export default function PricingPage()
               <CardHeader className="text-center">
                 <CardTitle className="text-2xl">Enterprise</CardTitle>
                 <div className="mt-4">
-                  <span className="text-base">Custom</span>
+                  <span className="text-4xl font-bold">Custom</span>
                 </div>
               </CardHeader>
               <CardContent className="space-y-4">
@@ -182,7 +187,7 @@ export default function PricingPage()
                 </div>
               </CardContent>
               <CardFooter>
-                <Button className="w-full" variant="outline">
+                <Button className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-lg shadow-lg shadow-emerald-600/30 hover:shadow-xl hover:shadow-emerald-600/40 hover:scale-105 transition-all duration-200">
                   Contact Sales
                 </Button>
               </CardFooter>
@@ -277,11 +282,11 @@ export default function PricingPage()
               Start your free trial today and streamline your workflow.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" className="bg-emerald-600 hover:bg-emerald-700">
+              <Button size="lg" className="bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-lg shadow-lg shadow-emerald-600/30 hover:shadow-xl hover:shadow-emerald-600/40 hover:scale-105 transition-all duration-200">
                 Start Free Trial
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Button>
-              <Button size="lg" variant="outline">
+              <Button size="lg" className="border-2 border-emerald-600 text-emerald-600 hover:bg-emerald-600 hover:text-white font-semibold rounded-lg shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-200">
                 Schedule Demo
               </Button>
             </div>
